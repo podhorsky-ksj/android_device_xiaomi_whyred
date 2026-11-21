@@ -9,6 +9,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_o_mr1.mk)
 
+# Keep ADB root out of this ROM; kernel BakaSU support is independent.
+TARGET_EXCLUDE_ADB_ROOT := true
+
 # Inherit some common Lineage stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
@@ -24,6 +27,10 @@ PRODUCT_DEVICE := whyred
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_NAME := lineage_whyred
 PRODUCT_MODEL := Redmi Note 5
+
+# Feed LineageOS Updater from this device's GitHub Releases.
+PRODUCT_SYSTEM_PROPERTIES += \
+    lineage.updater.uri=https://api.github.com/repos/podhorsky-ksj/Rom_Releases/releases?per_page=100
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 

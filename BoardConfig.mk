@@ -7,6 +7,10 @@
 # Inherit from bouquet-common
 include device/xiaomi/bouquet-common/BoardConfigCommon.mk
 
+# The sdm660 kernel fixes zRAM size through this boot argument; its disksize
+# sysfs handler ignores the value written by init.qcom.post_boot.sh.
+BOARD_KERNEL_CMDLINE += zram.resize=3
+
 DEVICE_PATH := device/xiaomi/bouquet
 
 # Boot animation
