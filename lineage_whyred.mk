@@ -30,7 +30,7 @@ PRODUCT_MODEL := Redmi Note 5
 
 # Feed LineageOS Updater from this device's GitHub Releases.
 PRODUCT_SYSTEM_PROPERTIES += \
-    lineage.updater.uri=https://api.github.com/repos/podhorsky-ksj/Rom_Releases/releases?per_page=100
+    lineage.updater.uri=https://api.github.com/repos/podhorsky-ksj/Rom_Releases/releases
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
