@@ -8,8 +8,5 @@
 
 set -e
 
-export DEVICE=whyred
-export DEVICE_COMMON=bouquet-common
-export VENDOR=xiaomi
-
-"./../../${VENDOR}/${DEVICE_COMMON}/setup-makefiles.sh" "$@"
+script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+exec "$script_dir/extract-files.sh" --regenerate_makefiles "$@"

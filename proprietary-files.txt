@@ -661,10 +661,10 @@ vendor/firmware/fpctzappfingerprint.b07
 vendor/firmware/fpctzappfingerprint.mdt
 
 # Fingerprint sensor
--vendor/app/FingerprintExtensionService/FingerprintExtensionService.apk
+vendor/app/FingerprintExtensionService/FingerprintExtensionService.apk;EXTRACT_ONLY
 vendor/etc/permissions/com.fingerprints.extension.xml
 vendor/framework/com.fingerprints.extension.jar
-vendor/lib64/hw/fingerprint.fpc.default.so
+vendor/lib64/hw/fingerprint.fpc.default.so|3560e63a150a8a5289840a2e418870d6f005ce1d
 vendor/lib64/hw/fingerprint.goodix.default.so
 vendor/lib64/com.fingerprints.extension@1.0.so
 vendor/lib64/libgf_ca.so
@@ -714,8 +714,8 @@ vendor/bin/thermal-engine
 vendor/lib/libthermalfeature.so
 vendor/lib64/libthermalfeature.so
 vendor/lib64/libthermalioctl.so
--vendor/lib/libthermalclient.so
--vendor/lib64/libthermalclient.so
+vendor/lib/libthermalclient.so;EXTRACT_ONLY
+vendor/lib64/libthermalclient.so;EXTRACT_ONLY
 
 # Wifi - from jasmine V11.0.8.0.QDIMIXM
 vendor/bin/cnss-daemon|a371213adc8fc7677d519c8d942761ffeee0f345
